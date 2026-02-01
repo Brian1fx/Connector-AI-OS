@@ -1,0 +1,9 @@
+{
+  "name": "Connector AI OS 3",
+  "description": "A high-fidelity sci-fi operating system for AGI control, featuring live evolution logs, vision-voice assistant, and modular system monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
